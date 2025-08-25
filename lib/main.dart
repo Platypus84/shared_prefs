@@ -9,7 +9,7 @@ Future<void> main() async {
 }
 
 class MainApp extends StatefulWidget {
-  MainApp({super.key});
+  const MainApp({super.key});
 
   @override
   State<MainApp> createState() => _MainAppState();
@@ -74,9 +74,9 @@ class _MainAppState extends State<MainApp> {
                 SizedBox(height: 64),
                 Text('Dark Mode'),
                 Switch(
-                  value: _darkMode ?? false,
-                  onChanged: (darkmode) {
-                    _toggleDarkMode(darkmode);
+                  value: _darkMode,
+                  onChanged: (mode) {
+                    _toggleDarkMode(mode);
                   },
                 ),
                 SizedBox(height: 32),
